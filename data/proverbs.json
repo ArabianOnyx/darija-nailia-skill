@@ -1,0 +1,596 @@
+{
+  "schema_version": "0.1.3",
+  "dataset": "proverbs",
+  "project": "الدارجة النائلية | Darija Nailia",
+  "description_ar": "أقوال مأثورة في سياق المدونة المنشورة.",
+  "status": "in_progress",
+  "allowed_verification_statuses": [
+    "موثقة",
+    "مؤكدة محلياً",
+    "غير مؤكدة"
+  ],
+  "allowed_dialect_scopes": [
+    "نائلية موثقة",
+    "مشتركة مع لهجات أخرى",
+    "غير محددة"
+  ],
+  "last_updated": "2026-12-19",
+  "entries": [
+    {
+      "id": "prv-0001",
+      "proverb": "نعجة جيفة خير من معزة حيّة.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تُفضّل النعجة الميتة على المعزة الحية في هذا القول"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 32, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "prv-0002",
+      "proverb": "النعجة حرّة على المعزة.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تفضيل النعجة على المعزة"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 32, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "prv-0003",
+      "proverb": "الميتة بصوفها خير من الحية بشعرها ولحمها الباقي.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تفضيل الميتة بصوفها على الحية بشعرها ولحمها"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 32, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "prv-0004",
+      "proverb": "المعزات ولا الفقر، والبنات ولا العقر.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تفضيل المعزات على الفقر والبنات على العقر"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. pp. 32–33, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "إصلاح الفصل بين الكلمات."
+    },
+    {
+      "id": "prv-0005",
+      "proverb": "أخذ الثار ما هو عار.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "أخذ الثأر ليس عاراً في سياق القول الموروث"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 77, n. 118.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تصحيح المعنى الموروث إلى عار."
+    },
+    {
+      "id": "prv-0006",
+      "proverb": "الموت في أخذ الثار خير من المعيشة مع العار.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "يفضّل القول الموت في أخذ الثأر على العيش مع العار"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 77, n. 118.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "prv-0007",
+      "proverb": "الجود من العظام والجدود.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "الجود موروث من الآباء والأجداد"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 109, n. 194.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "بيان صلة الجود بالآباء والأجداد."
+    },
+    {
+      "id": "prv-0008",
+      "proverb": "امشي بالداسة حتى يجيك الصباط.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "المشي بنعال من خرق حتى تتاح الأحذية"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 50, n. 55.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "توضيح المعنى الحرفي للصباط والداسة."
+    },
+    {
+      "id": "prv-0009",
+      "proverb": "معرفة الناس كنوز.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "معرفة الناس بمنزلة الكنوز"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 131, n. 262.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تصحيح معنى معرفة الناس."
+    },
+    {
+      "id": "prv-0012",
+      "proverb": "كلّ ما دوّرت المعزة في قرون الجبال تودّي في دار الدبّاغ.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تدفع المعزة في دار الدباغ ثمن ما أتلفته على قمم الجبال"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 32, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "إعادة المعنى الحرفي إلى دباغة الجلد."
+    },
+    {
+      "id": "prv-0013",
+      "proverb": "كلّ شاه معلقة من كراعها.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "كل شاة معلقة من كراعها"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 33, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "prv-0014",
+      "proverb": "بين الغرزة والغرزة ترقد المعزة.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "بين الغرزة والغرزة ترقد المعزة"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 33, n. 6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "prv-0015",
+      "proverb": "انت كالخروف المضاير ينكع بسبع ويبات يصيح.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تشبيه بحمل يرضع من سبع نعاج ويبيت يصيح"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 43, n. 37.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تصحيح التشبيه بالحمل الذي يرضع من سبع نعاج ثم يصيح."
+    },
+    {
+      "id": "prv-0017",
+      "proverb": "الشاه المذبوحة ما يوجعها سليخ.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "لا يؤلم الشاة المذبوحة سلخها"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 140, n. 283.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "حذف تفسير الألوان غير المسند."
+    },
+    {
+      "id": "prv-0018",
+      "proverb": "لي يغضب على الكرشة يرضى على المصران.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "من لم يرضَ بالكرشة اكتفى بالمصران"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 141, n. 286.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "توضيح المقابلة بين الكرشة والمصران."
+    },
+    {
+      "id": "prv-0019",
+      "proverb": "الحلفا غطا دفأ ووفا.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "الحلفا غطاء ودفء وغذاء"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 63, n. 77.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تصحيح معنى الحلفا بوصفها غطاء ودفئاً وغذاء."
+    },
+    {
+      "id": "prv-0020",
+      "proverb": "اللي حفر حفرة يطيح فيها، واللي يرفد قربة تقطّر على ظهره.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "من حفر حفرة يقع فيها، ومن يحمل قربة تقطر على ظهره"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 111, n. 201.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "إكمال شطر القربة على الظهر."
+    },
+    {
+      "id": "prv-0021",
+      "proverb": "العربي منين يجلس كيف المسمار منين يتفلّس.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "العربي منين يجلس كيف المسمار منين يتفلّس"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 130, n. 262.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة. قول تاريخي في سياق المقارنة الاجتماعية ولا يصف جماعة معاصرة بأكملها."
+    },
+    {
+      "id": "prv-0022",
+      "proverb": "للعربي والفار ما تحلّش باب الدار، يدوا في المثرد وعينيه في مولاة الدار.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "للعربي والفار ما تحلّش باب الدار، يدوا في المثرد وعينيه في مولاة الدار"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 130, n. 262.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة. قول تاريخي في سياق المقارنة الاجتماعية ولا يصف جماعة معاصرة بأكملها."
+    },
+    {
+      "id": "prv-0023",
+      "proverb": "سلّم على عربي تخسر خبزة.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "إذا سلّمت على عربي خسرت خبزة، في سياق وصف الضيافة"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 130, n. 262.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تصحيح صيغة سلّم على عربي."
+    },
+    {
+      "id": "prv-0024",
+      "proverb": "بلاد السوق دويرات، اشري تتعشى، اكري تبات.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "بلاد السوق بيوت صغيرة، تدفع لتأكل وتستأجر لتبيت"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 130, n. 262.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "توضيح معنى الشراء والكراء."
+    },
+    {
+      "id": "prv-0027",
+      "proverb": "سوق النسا سوق المطاير، يا داخل رد بالك، يوروك في الربح قنطار، ويرزوك في راس مالك.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "تحذير من خسارة رأس المال في سوق النساء في سياق القول الموروث"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 132, n. 264.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة. قول تاريخي في سياق المقارنة الاجتماعية ولا يصف جماعة معاصرة بأكملها."
+    },
+    {
+      "id": "prv-0028",
+      "proverb": "العريان يبان نهار السوق.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "يظهر العريان يوم السوق"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 132, n. 264.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة. قول تاريخي في سياق المقارنة الاجتماعية ولا يصف جماعة معاصرة بأكملها."
+    },
+    {
+      "id": "prv-0029",
+      "proverb": "عالم في الكتوب وحمار في السوق.",
+      "alternative_wordings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "مقابلة العلم بالكتب بالعجز في السوق"
+      ],
+      "cultural_context": null,
+      "usage_context": null,
+      "region": [],
+      "region_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 132, n. 264.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "إزالة المسافة الزائدة وتوضيح المقابلة بين الكتب والسوق."
+    }
+  ]
+}

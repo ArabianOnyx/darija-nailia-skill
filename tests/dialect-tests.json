@@ -1,0 +1,8 @@
+{
+  "schema_version": "0.1.3",
+  "test_suite": "dialect-tests",
+  "description_ar": "حالات اختبار التمييز اللهجي والتحقق من النطاق اللهجي dialect_scope (نائلية موثقة / مشتركة مع لهجات أخرى / غير محددة) بشكل منفصل عن verification_status. فارغة حالياً عن قصد حتى تتوفر بيانات حقيقية موثقة.",
+  "status": "awaiting_verified_data",
+  "last_updated": "2026-12-19",
+  "cases": []
+}

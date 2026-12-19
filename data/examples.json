@@ -1,0 +1,330 @@
+{
+  "schema_version": "0.1.3",
+  "dataset": "examples",
+  "project": "الدارجة النائلية | Darija Nailia",
+  "description_ar": "مقتطفات وحوارات وأبيات وحكايات من النص المنشور.",
+  "status": "in_progress",
+  "allowed_verification_statuses": [
+    "موثقة",
+    "مؤكدة محلياً",
+    "غير مؤكدة"
+  ],
+  "allowed_dialect_scopes": [
+    "نائلية موثقة",
+    "مشتركة مع لهجات أخرى",
+    "غير محددة"
+  ],
+  "last_updated": "2026-12-19",
+  "entries": [
+    {
+      "id": "exm-0001",
+      "text": "حلّ عينك باش ما يقعد شي عليك خروف راقد، ساعة ساعة احسبهم وعدّ",
+      "arabic_explanation": "مراقبة الحملان وإحصاؤها في خطاب الراعي",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [
+        "exp-0003"
+      ],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 41, § 2.6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار النص إلى مقتطف عن مراقبة الحملان وإحصائها. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0002",
+      "text": "عندي خمسين علّوش",
+      "arabic_explanation": "جواب الراعي عن عدد المواليد",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 41, § 2.6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار الحوار إلى جواب الراعي. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0004",
+      "text": "يا سيدي، كاينين نعاج قريب يولدوا",
+      "arabic_explanation": "جواب عن قرب ولادة نعاج",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 42, § 2.6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار الحوار إلى جواب الراعي. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0005",
+      "text": "يا راعي النعجة راها مريضة، ما هيش سارّة، واش تقول؟",
+      "arabic_explanation": "سؤال للراعي عن نعجة مريضة",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 55, § 2.13.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار السؤال إلى الجزء المقروء. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0006",
+      "text": "المطروفة تموت، ما تحياش",
+      "arabic_explanation": "قول تاريخي في وصف حالة تسمّى المطروفة",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 55, § 2.13.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار إلى عبارة موثقة عن المطروفة. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0008",
+      "text": "المجنونة ما عندها شي دوا",
+      "arabic_explanation": "قول تاريخي عن حالة تسمّى المجنونة، وليس حكماً طبياً",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 56, § 2.13.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار إلى قول تاريخي عن المجنونة دون تقديمه نصيحة علاجية. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0009",
+      "text": "المنزوقة كي تاكل العشب",
+      "arabic_explanation": "مقتطف من وصف حالة المنزوقة",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 56, § 2.13.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار إلى بداية الوصف وتجنب تفاصيل العلاج غير المحققة. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0010",
+      "text": "المطروفة والمجنونة تتّكل، المروية والمنزوقة ما ناكلوهاش شي",
+      "arabic_explanation": "وصف تاريخي لعادات الأكل وليس إرشاداً غذائياً",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 56, § 2.13.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "ضبط العبارة بوصفها وصفاً تاريخياً لا إرشاداً غذائياً. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0011",
+      "text": "سرّح لها صبي",
+      "arabic_explanation": "مقتطف شعري",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 94, § 4.2.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تعيين مقتطف شعري بدلاً من تعليم للرعاية. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0012",
+      "text": "طيّب من الطيّب",
+      "arabic_explanation": "مقتطف شعري في سياق الحليب",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 108, § 5.1.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تعيين مقتطف شعري عن الحليب. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    },
+    {
+      "id": "exm-0013",
+      "text": "يا مولاة الرخايل، فركتي ما في الذخاير",
+      "arabic_explanation": "بيت غنائي في سياق الرحيل",
+      "region": [
+        "الجلفة"
+      ],
+      "region_ids": [
+        "reg-0001"
+      ],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 122, § 5.11, n. 243.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تعيين بيت غنائي وتصحيح تفسيره. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة. يرد وسم الجلفة في سياق المصدر."
+    },
+    {
+      "id": "exm-0014",
+      "text": "يا مولاة الفحل، فركتي ما في الرحل",
+      "arabic_explanation": "بيت غنائي في سياق الرحيل",
+      "region": [
+        "الجلفة"
+      ],
+      "region_ids": [
+        "reg-0001"
+      ],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 122, § 5.11, n. 243.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تعيين بيت غنائي عن الرحل. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة. يرد وسم الجلفة في سياق المصدر."
+    },
+    {
+      "id": "exm-0015",
+      "text": "يا مولاة الكباش، فركتي ما في القشاش",
+      "arabic_explanation": "بيت غنائي في سياق الرحيل",
+      "region": [
+        "الجلفة"
+      ],
+      "region_ids": [
+        "reg-0001"
+      ],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 122, § 5.11, n. 243.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تعيين بيت غنائي عن القشاش. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة. يرد وسم الجلفة في سياق المصدر."
+    },
+    {
+      "id": "exm-0016",
+      "text": "يا مولاة الشرف، رانا قرّف",
+      "arabic_explanation": "بيت غنائي تفسّره الترجمة في سياق الجوع",
+      "region": [
+        "الجلفة"
+      ],
+      "region_ids": [
+        "reg-0001"
+      ],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 122, § 5.11, n. 243.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "تعيين بيت غنائي وتصحيح معنى الشرف في السياق. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة. يرد وسم الجلفة في سياق المصدر."
+    },
+    {
+      "id": "exm-0017",
+      "text": "يا ربي وإلى ما جابت شي الغلم نعجة كحلة؟",
+      "arabic_explanation": "سؤال الذيب لربّه في حكاية عن الغنم",
+      "region": [
+        "الجلفة"
+      ],
+      "region_ids": [
+        "reg-0001"
+      ],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 83, § 3.13.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار الحكاية وتصحيح هوية المحاورين إلى الذيب وربّي في النص. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة. يرد وسم الجلفة في سياق المصدر."
+    },
+    {
+      "id": "exm-0018",
+      "text": "الخير في دموع السماء",
+      "arabic_explanation": "مقتطف من دعاء بالمطر",
+      "region": [],
+      "region_ids": [],
+      "related_entry_ids": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. pp. 62–63, § 3.3, n. 76.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "اختصار الدعاء بالمطر إلى مقتطف. النص مقتطف، وقد سُوّي الرسم الإملائي عند الحاجة."
+    }
+  ]
+}

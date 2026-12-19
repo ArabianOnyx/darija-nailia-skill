@@ -1,0 +1,246 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArabianOnyx/darija-nailia-skill/schemas/vocabulary.schema.json",
+  "title": "Darija Nailia Vocabulary Dataset",
+  "description": "مخطط عقد البيانات لملف data/vocabulary.json الخاص بمفردات الدارجة النائلية (يفصل بين حالة التحقق verification_status والنطاق اللهجي dialect_scope).",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset",
+    "project",
+    "description_ar",
+    "status",
+    "allowed_verification_statuses",
+    "allowed_dialect_scopes",
+    "last_updated",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "dataset": {
+      "type": "string",
+      "enum": ["vocabulary"]
+    },
+    "project": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description_ar": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "type": "string",
+      "enum": ["initial_empty_template", "in_progress", "under_review"]
+    },
+    "allowed_verification_statuses": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "موثقة",
+          "مؤكدة محلياً",
+          "غير مؤكدة"
+        ]
+      }
+    },
+    "allowed_dialect_scopes": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "enum": [
+          "نائلية موثقة",
+          "مشتركة مع لهجات أخرى",
+          "غير محددة"
+        ]
+      }
+    },
+    "last_updated": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "word",
+          "meanings",
+          "verification_status",
+          "dialect_scope"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^voc-[0-9]{4,}$"
+          },
+          "word": {
+            "type": "string",
+            "minLength": 1
+          },
+          "alternative_spellings": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "pronunciation": {
+            "type": ["string", "null"]
+          },
+          "arabizi": {
+            "type": ["string", "null"]
+          },
+          "part_of_speech": {
+            "type": ["string", "null"]
+          },
+          "meanings": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "example_sentences": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["sentence"],
+              "properties": {
+                "sentence": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "context": {
+                  "type": ["string", "null"]
+                },
+                "region_id": {
+                  "type": ["string", "null"],
+                  "pattern": "^reg-[0-9]{4,}$"
+                },
+                "source": {
+                  "type": ["string", "null"]
+                }
+              }
+            }
+          },
+          "region": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "region_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^reg-[0-9]{4,}$"
+            }
+          },
+          "usage_context": {
+            "type": ["string", "null"]
+          },
+          "generation_notes": {
+            "type": ["string", "null"]
+          },
+          "related_terms": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "dialect_scope": {
+            "type": "string",
+            "enum": [
+              "نائلية موثقة",
+              "مشتركة مع لهجات أخرى",
+              "غير محددة"
+            ]
+          },
+          "source": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["type"],
+            "properties": {
+              "source_id": {
+                "type": ["string", "null"],
+                "pattern": "^src-[0-9]{4,}$"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "direct_oral_testimony",
+                  "published_linguistic_research",
+                  "historical_written_source",
+                  "literary_or_poetic_source",
+                  "public_audio_or_video_recording",
+                  "community_submission",
+                  "unverified_online_claim"
+                ]
+              },
+              "reference": {
+                "type": ["string", "null"]
+              },
+              "collection_date": {
+                "type": ["string", "null"],
+                "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+              },
+              "region_or_community": {
+                "type": ["string", "null"]
+              },
+              "context_of_use": {
+                "type": ["string", "null"]
+              },
+              "contributor_label": {
+                "type": ["string", "null"]
+              },
+              "consent_recorded": {
+                "type": ["boolean", "null"]
+              },
+              "publication_consent_recorded": {
+                "type": ["boolean", "null"]
+              },
+              "uncertainty_notes": {
+                "type": ["string", "null"]
+              },
+              "notes": {
+                "type": ["string", "null"]
+              }
+            }
+          },
+          "verification_status": {
+            "type": "string",
+            "enum": [
+              "موثقة",
+              "مؤكدة محلياً",
+              "غير مؤكدة"
+            ]
+          },
+          "date_recorded": {
+            "type": ["string", "null"],
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "notes": {
+            "type": ["string", "null"]
+          }
+        }
+      }
+    }
+  }
+}

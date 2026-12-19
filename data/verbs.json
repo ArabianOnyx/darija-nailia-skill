@@ -1,0 +1,72 @@
+{
+  "schema_version": "0.1.3",
+  "dataset": "verbs",
+  "project": "الدارجة النائلية | Darija Nailia",
+  "description_ar": "صيغ فعلية موثقة في سياق النص.",
+  "status": "in_progress",
+  "allowed_verification_statuses": [
+    "موثقة",
+    "مؤكدة محلياً",
+    "غير مؤكدة"
+  ],
+  "allowed_dialect_scopes": [
+    "نائلية موثقة",
+    "مشتركة مع لهجات أخرى",
+    "غير محددة"
+  ],
+  "last_updated": "2026-12-19",
+  "entries": [
+    {
+      "id": "vrb-0001",
+      "verb": "يموت",
+      "alternative_spellings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "يموت"
+      ],
+      "conjugations": [],
+      "example_sentences": [],
+      "region": [],
+      "region_ids": [],
+      "usage_context": null,
+      "related_terms": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 35, § 2.1.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    },
+    {
+      "id": "vrb-0002",
+      "verb": "يجي",
+      "alternative_spellings": [],
+      "pronunciation": null,
+      "arabizi": null,
+      "meanings": [
+        "يأتي"
+      ],
+      "conjugations": [],
+      "example_sentences": [],
+      "region": [],
+      "region_ids": [],
+      "usage_context": null,
+      "related_terms": [],
+      "dialect_scope": "غير محددة",
+      "source": {
+        "type": "published_linguistic_research",
+        "reference": "Jean Lethielleux, Le mouton dans les tribus nomades présahariennes. Textes arabes et français et notes explicatives et ethnographiques, présentation et édition de Francisco Moscoso García, El Jardín de la Voz 22, Universidad de Alcalá / UNAM, 2022. ISBN 978-84-09-43592-0. p. 41, § 2.6.",
+        "collection_date": null,
+        "uncertainty_notes": null
+      },
+      "verification_status": "موثقة",
+      "date_recorded": null,
+      "notes": "قوبل المدخل بالسياق أو الحاشية في المصدر. لا يثبت ذلك اختصاصه بلهجة واحدة."
+    }
+  ]
+}
